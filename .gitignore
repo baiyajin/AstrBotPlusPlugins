@@ -1,0 +1,8 @@
+__pycache__
+.vscode
+.venv
+.idea
+.DS_Store
+venv
+uv.lock
+group_databases
