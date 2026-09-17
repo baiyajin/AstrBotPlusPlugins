@@ -1,9 +1,0 @@
-__pycache__
-.vscode
-.venv
-.idea
-.DS_Store
-venv
-uv.lock
-astrbot_plugin_self_learning
-nene_astra_bot/data
